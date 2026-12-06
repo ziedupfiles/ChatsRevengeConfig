@@ -8,11 +8,11 @@
         "input": false,
         "variants": [
           {
-            "price": "300",
+            "price": "50",
             "disabled": false,
             "type": "bits",
             "variantID": "Turn off1795898945557",
-            "duration": "3",
+            "duration": "5",
             "cooldown": "60"
           }
         ]
@@ -24,7 +24,7 @@
         "input": false,
         "variants": [
           {
-            "price": "100",
+            "price": "10",
             "disabled": false,
             "type": "bits",
             "variantID": "Blur1795898959295",
@@ -40,7 +40,7 @@
         "input": false,
         "variants": [
           {
-            "price": "50",
+            "price": "10",
             "disabled": false,
             "type": "bits",
             "variantID": "Rotate1795898974243",
@@ -72,23 +72,26 @@
         "variants": [
           {
             "duration": null,
-            "price": "300",
+            "price": "10",
             "type": "bits",
-            "variantID": "minimize0"
+            "variantID": "minimize0",
+            "cooldown": "20"
           }
         ]
       },
       "Open a Pop Up": {
         "id": "popup",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
         "variants": [
           {
             "duration": null,
-            "price": "300",
+            "price": "10",
             "type": "bits",
-            "variantID": "popup0"
+            "variantID": "popup0",
+            "cooldown": "20",
+            "disabled": false
           }
         ]
       },
@@ -99,11 +102,11 @@
         "input": false,
         "variants": [
           {
-            "price": "100",
+            "price": "10",
             "disabled": false,
             "type": "bits",
             "variantID": "Glitch Window1795899010952",
-            "duration": "5",
+            "duration": "10",
             "cooldown": "60"
           }
         ]
@@ -115,7 +118,7 @@
         "input": false,
         "variants": [
           {
-            "price": "100",
+            "price": "10",
             "disabled": false,
             "type": "bits",
             "variantID": "Pixelate Window1795899024297",
@@ -127,9 +130,17 @@
       "Lag Window": {
         "id": "lag",
         "unique": false,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "10",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Lag Window1796562335242",
+            "duration": "10"
+          }
+        ]
       },
       "Shrink Window": {
         "id": "ant",
@@ -138,7 +149,7 @@
         "input": false,
         "variants": [
           {
-            "price": "150",
+            "price": "10",
             "disabled": false,
             "type": "bits",
             "variantID": "Shrink Window1795899036456",
@@ -153,7 +164,7 @@
         "input": false,
         "variants": [
           {
-            "price": "30",
+            "price": "10",
             "disabled": false,
             "type": "bits",
             "variantID": "Invert Colors1795899062608",
@@ -165,9 +176,17 @@
       "Mirror Screen": {
         "id": "mirror",
         "unique": false,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "10",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Mirror Screen1796562347474",
+            "duration": "10"
+          }
+        ]
       }
     },
     "Input": {
