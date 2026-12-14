@@ -181,7 +181,7 @@
         "variants": [
           {
             "price": "200",
-            "disabled": false,
+            "disabled": true,
             "type": "bits",
             "variantID": "Block mouse1764205191060",
             "duration": "5",
@@ -194,7 +194,15 @@
         "unique": false,
         "disabled": true,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "300",
+            "disabled": true,
+            "type": "bits",
+            "variantID": "block keyboard1797292160280",
+            "duration": "1"
+          }
+        ]
       },
       "Remove keyboard effect": {
         "id": "cancel_keyboard",
