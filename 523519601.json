@@ -173,7 +173,7 @@
             "disabled": false,
             "type": "bits",
             "variantID": "Block mouse1747063266151",
-            "duration": "120",
+            "duration": "60",
             "cooldown": "800"
           }
         ]
@@ -189,8 +189,8 @@
             "disabled": false,
             "type": "bits",
             "variantID": "block keyboard1747063306965",
-            "duration": "240",
-            "cooldown": "800"
+            "duration": "120",
+            "cooldown": "500"
           }
         ]
       },
