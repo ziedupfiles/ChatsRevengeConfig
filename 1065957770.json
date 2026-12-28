@@ -191,12 +191,7 @@
         "unique": true,
         "disabled": true,
         "input": true,
-        "variants": [
-          {
-            "duration": null,
-            "price": "300"
-          }
-        ]
+        "variants": []
       }
     },
     "Lethal Company": {
@@ -1244,23 +1239,47 @@
       "Suggest Wild Encounter": {
         "id": "firered_wild",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": true,
-        "variants": []
+        "variants": [
+          {
+            "price": "150",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Suggest Wild Encounter1798434819752",
+            "cooldown": "90"
+          }
+        ]
       },
       "Double Money": {
         "id": "firered_doubleBank",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "250",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Double Money1798434832047",
+            "cooldown": "90"
+          }
+        ]
       },
       "Half Money": {
         "id": "firered_halfBank",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "300",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Half Money1798434842664",
+            "cooldown": "900"
+          }
+        ]
       },
       "Empty All Money": {
         "id": "firered_halfBank",
@@ -1272,30 +1291,62 @@
       "Full Heal": {
         "id": "firered_heal",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "50",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Full Heal1798434852663",
+            "cooldown": "90"
+          }
+        ]
       },
       "Enemy Full Heal": {
         "id": "firered_healEnemy",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "150",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Enemy Full Heal1798434864688",
+            "cooldown": "90"
+          }
+        ]
       },
       "25% Health Down": {
         "id": "firered_reduceHP",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "300",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "25% Health Down1798434873623",
+            "cooldown": "120"
+          }
+        ]
       },
       "25% PP Down": {
         "id": "firered_reducePP",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "300",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "25% PP Down1798434887215",
+            "cooldown": "120"
+          }
+        ]
       },
       "Drop to 1 HP": {
         "id": "firered_reduceHP",
@@ -1307,30 +1358,62 @@
       "Apply Poison": {
         "id": "poison",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "500",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Apply Poison1798434896600",
+            "cooldown": "240"
+          }
+        ]
       },
       "Apply Paralyze": {
         "id": "paralyze",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "500",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Apply Paralyze1798434907951",
+            "cooldown": "240"
+          }
+        ]
       },
       "Apply Sleep": {
         "id": "sleep",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "300",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Apply Sleep1798434916471",
+            "cooldown": "240"
+          }
+        ]
       },
       "Apply Burn": {
         "id": "burn",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "300",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Apply Burn1798434921984",
+            "cooldown": "240"
+          }
+        ]
       },
       "Reset Status": {
         "id": "resetstatus",
@@ -1342,37 +1425,77 @@
       "Apply Poison To Enemy": {
         "id": "poisonEnemy",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "150",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Apply Poison To Enemy1798434928551",
+            "cooldown": "90"
+          }
+        ]
       },
       "Apply Paralyze To Enemy": {
         "id": "paralyzeEnemy",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "150",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Apply Paralyze To Enemy1798434936656",
+            "cooldown": "90"
+          }
+        ]
       },
       "Apply Sleep To Enemy": {
         "id": "sleepEnemy",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "150",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Apply Sleep To Enemy1798434943448",
+            "cooldown": "90"
+          }
+        ]
       },
       "Apply Burn To Enemy": {
         "id": "burnEnemy",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "150",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Apply Burn To Enemy1798434950943",
+            "cooldown": "90"
+          }
+        ]
       },
       "Reset Enemy Status": {
         "id": "resetstatusEnemy",
         "unique": true,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "200",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Reset Enemy Status1798434956815",
+            "cooldown": "90"
+          }
+        ]
       }
     }
   },
