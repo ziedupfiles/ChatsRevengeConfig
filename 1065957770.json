@@ -144,9 +144,18 @@
       "Block mouse": {
         "id": "block_mouse",
         "unique": false,
-        "disabled": true,
+        "disabled": false,
         "input": false,
-        "variants": []
+        "variants": [
+          {
+            "price": "600",
+            "disabled": false,
+            "type": "bits",
+            "variantID": "Block mouse1798434771816",
+            "duration": "15",
+            "cooldown": "240"
+          }
+        ]
       },
       "block keyboard": {
         "id": "block_keyboard",
@@ -163,7 +172,8 @@
         "variants": [
           {
             "duration": null,
-            "price": "300"
+            "price": "300",
+            "cooldown": "90"
           }
         ]
       }
@@ -1379,5 +1389,6 @@
     "Delete": false,
     "Control": false,
     "BackSpace": false
-  }
+  },
+  "username": "Hunter_X_tv"
 }
